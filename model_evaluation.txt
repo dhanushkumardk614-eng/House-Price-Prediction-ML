@@ -1,0 +1,16 @@
+============================================================
+California Housing - Linear Regression Model Evaluation
+============================================================
+Model evaluated : model/linear_regression_model.pkl
+Test records    : 4128
+
+Evaluation Metrics:
+1. Mean Absolute Error (MAE)       : 0.5332 ($53,320.01)
+2. Root Mean Squared Error (RMSE)  : 0.7456 ($74,558.14)
+3. R-squared (R2) Score            : 0.5758 (57.58%)
+
+What These Results Mean (Simple English):
+- MAE: On average, our model's prediction is off by about 0.5332 units ($53,320.01) from the real house price.
+- RMSE: Also measures average error, but gives extra weight to large mistakes. Because RMSE ($74,558.14) is higher than MAE ($53,320.01), some houses have larger prediction errors.
+- R2 Score: The model explains about 57.58% of the variation in California house prices (100% would be a perfect prediction).
+============================================================
